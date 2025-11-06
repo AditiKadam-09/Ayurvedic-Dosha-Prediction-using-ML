@@ -1,0 +1,132 @@
+{
+  "Body Frame": {
+    "1": "Medium",
+    "2": "Thin and Lean",
+    "3": "Well Built"
+  },
+  "Type of Hair": {
+    "1": "Dry",
+    "2": "Greasy",
+    "3": "Normal"
+  },
+  "Color of Hair": {
+    "1": "Black",
+    "2": "Brown",
+    "3": "Grey"
+  },
+  "Skin": {
+    "1": "Dry,Rough",
+    "2": "Moist,Greasy",
+    "3": "Soft,Sweating"
+  },
+  "Complexion": {
+    "1": "Dark",
+    "2": "Glowing",
+    "3": "Pinkish"
+  },
+  "Body Weight": {
+    "1": "Normal",
+    "2": "Overweight",
+    "3": "Underweight"
+  },
+  "Nails": {
+    "1": "Blackish",
+    "2": "Pinkish",
+    "3": "Redish"
+  },
+  "Size and Color of the Teeth": {
+    "1": "Irregular,Blackish",
+    "2": "Large,White",
+    "3": "Medium,Yellowish"
+  },
+  "Pace of Performing Work": {
+    "1": "Fast",
+    "2": "Medium",
+    "3": "Slow"
+  },
+  "Mental Activity": {
+    "1": "Aggressive",
+    "2": "Restless",
+    "3": "Stable"
+  },
+  "Memory": {
+    "1": "Good Memory",
+    "2": "Long Term",
+    "3": "Short term"
+  },
+  "Sleep Pattern": {
+    "1": "Less",
+    "2": "Moderate",
+    "3": "Sleepy"
+  },
+  "Weather Conditions": {
+    "1": "Dislike Cold",
+    "2": "Dislike Heat",
+    "3": "Dislike Moist"
+  },
+  "Reaction under Adverse Situations": {
+    "1": "Anger",
+    "2": "Anxiety",
+    "3": "Calm"
+  },
+  "Mood": {
+    "1": "Changes Quickly",
+    "2": "Changes Slowly",
+    "3": "Constant"
+  },
+  "Eating Habit": {
+    "1": "Improper Chewing",
+    "2": "Irregular Chewing",
+    "3": "Proper Chewing"
+  },
+  "Hunger": {
+    "1": "Irregular",
+    "2": "Skips Meal",
+    "3": "Sudden and Sharp"
+  },
+  "Body Temperature": {
+    "1": "Less than Normal",
+    "2": "More than Normal",
+    "3": "Normal"
+  },
+  "Joints": {
+    "1": "Healthy",
+    "2": "Heavy",
+    "3": "Weak"
+  },
+  "Nature": {
+    "1": "Egoistic,Fearless",
+    "2": "Forgiving,Grateful",
+    "3": "Jealous,Fearful"
+  },
+  "Body Energy": {
+    "1": "High",
+    "2": "Low",
+    "3": "Medium"
+  },
+  "Quality of Voice": {
+    "1": "Deep",
+    "2": "Fast",
+    "3": "Rough"
+  },
+  "Dreams": {
+    "1": "Fire",
+    "2": "Sky",
+    "3": "Water"
+  },
+  "Social Relations": {
+    "1": "Ambivert",
+    "2": "Extrovert",
+    "3": "Introvert"
+  },
+  "Body Odor": {
+    "1": "Mild",
+    "2": "Negligible",
+    "3": "Strong"
+  },
+  "Dosha": {
+    "1": "Kapha",
+    "2": "Pitta",
+    "3": "Vata"
+  }
+}
